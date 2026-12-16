@@ -1,0 +1,6 @@
+- namespace: envoy-gateway-system
+  path: helmfiles/envoy-gateway-system/helmfile.yaml
+- namespace: jx
+  path: helmfiles/jx/helmfile.yaml
+- namespace: tekton-pipelines
+  path: helmfiles/tekton-pipelines/helmfile.yaml
