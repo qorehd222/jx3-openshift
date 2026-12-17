@@ -17,8 +17,6 @@ spec:
     registry: ghcr.io
   environments:
   - key: dev
-  - key: staging
-  - key: production
   ingress:
     domain: "apps.corebk.baek.com"
     externalDNS: false
