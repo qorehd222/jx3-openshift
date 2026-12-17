@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  labels:
+    gitops.jenkins-x.io/pipeline: 'cluster'
+    name: jx-production
+    team: 'jx'
+  name: jx-production
+spec: {}
+status: {}
