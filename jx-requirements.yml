@@ -15,13 +15,8 @@ spec:
     registry: ghcr.io
   environments:
   - key: dev
-<<<<<<< HEAD
-=======
-    owner: qorehd222
-    repository: jx3-openshift
   - key: staging
   - key: production
->>>>>>> refs/remotes/origin/main
   ingress:
     domain: apps.corebk.baek.com
     kind: ingress
