@@ -15,6 +15,8 @@ spec:
     registry: ghcr.io
   environments:
   - key: dev
+    owner: qorehd222
+    repository: jx3-openshift
   - key: staging
   - key: production
   ingress:
