@@ -8,7 +8,7 @@ spec:
     provider: https://github.com
     providerKind: github
     repositories:
-    - name: fastapi-sample-front-app
+    - name: first-jx3-springboot-pipeline
     scheduler: in-repo
   slack:
     channel: '#jenkins-x-pipelines'
