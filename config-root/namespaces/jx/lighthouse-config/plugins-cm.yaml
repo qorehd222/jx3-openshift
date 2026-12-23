@@ -5,6 +5,7 @@ data:
     - lgtm_acts_as_approve: true
       repos:
       - qorehd222/jx3-openshift
+      - qorehd222/fastapi-sample-front-app
       require_self_approval: true
     cat: {}
     cherry_pick_unapproved: {}
@@ -16,6 +17,11 @@ data:
         env/prow/plugins.yaml:
           name: plugins
     external_plugins:
+      qorehd222/fastapi-sample-front-app:
+      - endpoint: http://cd-indicators.jx.svc.cluster.local/lighthouse/events
+        name: cd-indicators
+      - endpoint: http://lighthouse-webui-plugin.jx.svc.cluster.local/lighthouse/events
+        name: lighthouse-webui-plugin
       qorehd222/jx3-openshift:
       - endpoint: http://cd-indicators.jx.svc.cluster.local/lighthouse/events
         name: cd-indicators
@@ -25,6 +31,20 @@ data:
       additional_labels: null
     owners: {}
     plugins:
+      qorehd222/fastapi-sample-front-app:
+      - approve
+      - assign
+      - help
+      - hold
+      - lgtm
+      - lifecycle
+      - override
+      - size
+      - trigger
+      - wip
+      - cat
+      - dog
+      - pony
       qorehd222/jx3-openshift:
       - config-updater
       - approve
@@ -51,7 +71,10 @@ data:
     triggers:
     - repos:
       - qorehd222/jx3-openshift
+      - qorehd222/fastapi-sample-front-app
       trusted_org: qorehd222
+    welcome:
+    - message_template: Welcome
 kind: ConfigMap
 metadata:
   name: plugins
