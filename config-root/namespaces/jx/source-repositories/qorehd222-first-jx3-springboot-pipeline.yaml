@@ -1,0 +1,21 @@
+apiVersion: jenkins.io/v1
+kind: SourceRepository
+metadata:
+  labels:
+    gitops.jenkins-x.io/pipeline: 'namespaces'
+    owner: qorehd222
+    provider: github
+    repository: first-jx3-springboot-pipeline
+  name: qorehd222-first-jx3-springboot-pipeline
+  namespace: jx
+spec:
+  httpCloneURL: https://github.com/qorehd222/first-jx3-springboot-pipeline.git
+  org: qorehd222
+  provider: https://github.com
+  providerKind: github
+  providerName: github
+  repo: first-jx3-springboot-pipeline
+  scheduler:
+    kind: ""
+    name: in-repo
+  url: https://github.com/qorehd222/first-jx3-springboot-pipeline

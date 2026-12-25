@@ -5,17 +5,17 @@ metadata:
     gitops.jenkins-x.io/pipeline: 'namespaces'
     owner: qorehd222
     provider: github
-    repository: fastapi-sample-front-app
-  name: qorehd222-fastapi-sample-front-app
+    repository: python-http-sample
+  name: qorehd222-python-http-sample
   namespace: jx
 spec:
-  httpCloneURL: https://github.com/qorehd222/fastapi-sample-front-app.git
+  httpCloneURL: https://github.com/qorehd222/python-http-sample.git
   org: qorehd222
   provider: https://github.com
   providerKind: github
   providerName: github
-  repo: fastapi-sample-front-app
+  repo: python-http-sample
   scheduler:
     kind: ""
     name: in-repo
-  url: https://github.com/qorehd222/fastapi-sample-front-app
+  url: https://github.com/qorehd222/python-http-sample

@@ -5,7 +5,8 @@ data:
     - lgtm_acts_as_approve: true
       repos:
       - qorehd222/jx3-openshift
-      - qorehd222/fastapi-sample-front-app
+      - qorehd222/first-jx3-springboot-pipeline
+      - qorehd222/python-http-sample
       require_self_approval: true
     cat: {}
     cherry_pick_unapproved: {}
@@ -17,7 +18,7 @@ data:
         env/prow/plugins.yaml:
           name: plugins
     external_plugins:
-      qorehd222/fastapi-sample-front-app:
+      qorehd222/first-jx3-springboot-pipeline:
       - endpoint: http://cd-indicators.jx.svc.cluster.local/lighthouse/events
         name: cd-indicators
       - endpoint: http://lighthouse-webui-plugin.jx.svc.cluster.local/lighthouse/events
@@ -27,11 +28,16 @@ data:
         name: cd-indicators
       - endpoint: http://lighthouse-webui-plugin.jx.svc.cluster.local/lighthouse/events
         name: lighthouse-webui-plugin
+      qorehd222/python-http-sample:
+      - endpoint: http://cd-indicators.jx.svc.cluster.local/lighthouse/events
+        name: cd-indicators
+      - endpoint: http://lighthouse-webui-plugin.jx.svc.cluster.local/lighthouse/events
+        name: lighthouse-webui-plugin
     label:
       additional_labels: null
     owners: {}
     plugins:
-      qorehd222/fastapi-sample-front-app:
+      qorehd222/first-jx3-springboot-pipeline:
       - approve
       - assign
       - help
@@ -60,6 +66,20 @@ data:
       - cat
       - dog
       - pony
+      qorehd222/python-http-sample:
+      - approve
+      - assign
+      - help
+      - hold
+      - lgtm
+      - lifecycle
+      - override
+      - size
+      - trigger
+      - wip
+      - cat
+      - dog
+      - pony
     requiresig: {}
     sigmention: {}
     size:
@@ -71,7 +91,8 @@ data:
     triggers:
     - repos:
       - qorehd222/jx3-openshift
-      - qorehd222/fastapi-sample-front-app
+      - qorehd222/first-jx3-springboot-pipeline
+      - qorehd222/python-http-sample
       trusted_org: qorehd222
     welcome:
     - message_template: Welcome
