@@ -10,6 +10,7 @@ spec:
     repositories:
     - name: first-jx3-springboot-pipeline
     - name: python-http-sample
+    - name: test01
     scheduler: in-repo
   slack:
     channel: '#jenkins-x-pipelines'
