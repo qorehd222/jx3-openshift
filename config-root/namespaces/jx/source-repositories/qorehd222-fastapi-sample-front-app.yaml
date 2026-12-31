@@ -1,0 +1,21 @@
+apiVersion: jenkins.io/v1
+kind: SourceRepository
+metadata:
+  labels:
+    gitops.jenkins-x.io/pipeline: 'namespaces'
+    owner: qorehd222
+    provider: github
+    repository: fastapi-sample-front-app
+  name: qorehd222-fastapi-sample-front-app
+  namespace: jx
+spec:
+  httpCloneURL: https://github.com/qorehd222/fastapi-sample-front-app.git
+  org: qorehd222
+  provider: https://github.com
+  providerKind: github
+  providerName: github
+  repo: fastapi-sample-front-app
+  scheduler:
+    kind: ""
+    name: in-repo
+  url: https://github.com/qorehd222/fastapi-sample-front-app

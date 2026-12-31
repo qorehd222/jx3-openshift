@@ -24,7 +24,7 @@ spec:
       labels:
         app: lighthouse-webhooks
       annotations:
-        jenkins-x.io/hash: '8ea224b0f385af9bd746a5284eee57d89de1c86075688eda26d5a88af761d4e6'
+        jenkins-x.io/hash: 'cf7d7d49d3a66c8f19096b968cc33f573e39cb4766bd77978e12606aa067340e'
         prometheus.io/port: "2112"
         prometheus.io/scrape: "true"
     spec:

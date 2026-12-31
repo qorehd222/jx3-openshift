@@ -7,6 +7,7 @@ data:
       LinkURL: null
     in_repo_config:
       enabled:
+        qorehd222/fastapi-sample-front-app: true
         qorehd222/first-jx3-springboot-pipeline: true
         qorehd222/jx3-openshift: true
         qorehd222/python-http-sample: true
@@ -21,6 +22,7 @@ data:
         required-if-present-contexts: null
         skip-unknown-contexts: false
       merge_method:
+        qorehd222/fastapi-sample-front-app: merge
         qorehd222/first-jx3-springboot-pipeline: merge
         qorehd222/jx3-openshift: merge
         qorehd222/python-http-sample: merge
@@ -35,6 +37,7 @@ data:
         - needs-rebase
         repos:
         - qorehd222/jx3-openshift
+        - qorehd222/fastapi-sample-front-app
         - qorehd222/first-jx3-springboot-pipeline
         - qorehd222/python-http-sample
       - labels:
@@ -47,6 +50,7 @@ data:
         - needs-rebase
         repos:
         - qorehd222/jx3-openshift
+        - qorehd222/fastapi-sample-front-app
         - qorehd222/first-jx3-springboot-pipeline
         - qorehd222/python-http-sample
       target_url: http://lighthouse-jx.apps.corebk.baek.com/merge/status
