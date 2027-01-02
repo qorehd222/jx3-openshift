@@ -10,6 +10,7 @@ spec:
     repositories:
     - name: fastapi-sample-front-app
     - name: first-jx3-springboot-pipeline
+    - name: https-github.com-qorehd222-test01
     - name: python-http-sample
     scheduler: in-repo
   slack:
