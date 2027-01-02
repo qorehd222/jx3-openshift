@@ -21,7 +21,7 @@ spec:
     metadata:
       labels:
         app: lighthouse-tekton-controller
-      annotations: {jenkins-x.io/hash: 'cf7d7d49d3a66c8f19096b968cc33f573e39cb4766bd77978e12606aa067340e'}
+      annotations: {jenkins-x.io/hash: '13c969ade71b9200cd6fd087c4b25e1f3b314659b965da2ea411639f99a9dd9f'}
     spec:
       serviceAccountName: lighthouse-tekton-controller
       containers:

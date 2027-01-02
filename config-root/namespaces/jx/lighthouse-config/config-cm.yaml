@@ -9,6 +9,7 @@ data:
       enabled:
         qorehd222/fastapi-sample-front-app: true
         qorehd222/first-jx3-springboot-pipeline: true
+        qorehd222/https-github.com-qorehd222-test01: true
         qorehd222/jx3-openshift: true
         qorehd222/python-http-sample: true
     plank: {}
@@ -24,6 +25,7 @@ data:
       merge_method:
         qorehd222/fastapi-sample-front-app: merge
         qorehd222/first-jx3-springboot-pipeline: merge
+        qorehd222/https-github.com-qorehd222-test01: merge
         qorehd222/jx3-openshift: merge
         qorehd222/python-http-sample: merge
       queries:
@@ -39,6 +41,7 @@ data:
         - qorehd222/jx3-openshift
         - qorehd222/fastapi-sample-front-app
         - qorehd222/first-jx3-springboot-pipeline
+        - qorehd222/https-github.com-qorehd222-test01
         - qorehd222/python-http-sample
       - labels:
         - updatebot
@@ -52,6 +55,7 @@ data:
         - qorehd222/jx3-openshift
         - qorehd222/fastapi-sample-front-app
         - qorehd222/first-jx3-springboot-pipeline
+        - qorehd222/https-github.com-qorehd222-test01
         - qorehd222/python-http-sample
       target_url: http://lighthouse-jx.apps.corebk.baek.com/merge/status
 kind: ConfigMap

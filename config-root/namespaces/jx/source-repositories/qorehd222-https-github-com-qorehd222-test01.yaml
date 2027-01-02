@@ -1,0 +1,21 @@
+apiVersion: jenkins.io/v1
+kind: SourceRepository
+metadata:
+  labels:
+    gitops.jenkins-x.io/pipeline: 'namespaces'
+    owner: qorehd222
+    provider: github
+    repository: https-github-com-qorehd222-test01
+  name: qorehd222-https-github-com-qorehd222-test01
+  namespace: jx
+spec:
+  httpCloneURL: https://github.com/qorehd222/https-github.com-qorehd222-test01.git
+  org: qorehd222
+  provider: https://github.com
+  providerKind: github
+  providerName: github
+  repo: https-github.com-qorehd222-test01
+  scheduler:
+    kind: ""
+    name: in-repo
+  url: https://github.com/qorehd222/https-github.com-qorehd222-test01

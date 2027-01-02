@@ -7,6 +7,7 @@ data:
       - qorehd222/jx3-openshift
       - qorehd222/fastapi-sample-front-app
       - qorehd222/first-jx3-springboot-pipeline
+      - qorehd222/https-github.com-qorehd222-test01
       - qorehd222/python-http-sample
       require_self_approval: true
     cat: {}
@@ -25,6 +26,11 @@ data:
       - endpoint: http://lighthouse-webui-plugin.jx.svc.cluster.local/lighthouse/events
         name: lighthouse-webui-plugin
       qorehd222/first-jx3-springboot-pipeline:
+      - endpoint: http://cd-indicators.jx.svc.cluster.local/lighthouse/events
+        name: cd-indicators
+      - endpoint: http://lighthouse-webui-plugin.jx.svc.cluster.local/lighthouse/events
+        name: lighthouse-webui-plugin
+      qorehd222/https-github.com-qorehd222-test01:
       - endpoint: http://cd-indicators.jx.svc.cluster.local/lighthouse/events
         name: cd-indicators
       - endpoint: http://lighthouse-webui-plugin.jx.svc.cluster.local/lighthouse/events
@@ -58,6 +64,20 @@ data:
       - dog
       - pony
       qorehd222/first-jx3-springboot-pipeline:
+      - approve
+      - assign
+      - help
+      - hold
+      - lgtm
+      - lifecycle
+      - override
+      - size
+      - trigger
+      - wip
+      - cat
+      - dog
+      - pony
+      qorehd222/https-github.com-qorehd222-test01:
       - approve
       - assign
       - help
@@ -113,6 +133,7 @@ data:
       - qorehd222/jx3-openshift
       - qorehd222/fastapi-sample-front-app
       - qorehd222/first-jx3-springboot-pipeline
+      - qorehd222/https-github.com-qorehd222-test01
       - qorehd222/python-http-sample
       trusted_org: qorehd222
     welcome:
